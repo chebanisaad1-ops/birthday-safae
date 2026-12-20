@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f9e7ea">
+  <meta name="description" content="A little journey through time, made with love for Safae's birthday.">
+  <title>For Safae ❤️ | A Birthday Journey</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23e793ad'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23fff8f2'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="photos.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body data-scene="welcome">
+
+  <header class="topbar is-hidden" id="topbar" aria-hidden="true" inert>
+    <div class="brand" aria-label="For Safae, a birthday journey">
+      <span class="brand__mark" aria-hidden="true">S</span>
+      <span class="brand__text">
+        <span class="brand__name">For Safae</span>
+        <span class="brand__sub">A birthday journey</span>
+      </span>
+    </div>
+
+    <div class="music-dock" id="music-dock" role="group" aria-label="Background music controls">
+      <button class="music-toggle" id="music-toggle" type="button" aria-label="Pause music" aria-pressed="true" title="Play or pause music">
+        <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.5-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg>
+        <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>
+      </button>
+      <span class="music-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="music-meta">
+        <span class="music-meta__label" id="music-label">Now playing</span>
+        <span class="music-meta__title" id="music-title">Happy Birthday</span>
+      </span>
+      <span class="music-divider" aria-hidden="true"></span>
+      <button class="icon-btn" id="mute-toggle" type="button" aria-label="Mute music" title="Mute or unmute music">
+        <svg class="icon icon-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.2v5.6h3.6l4.9 3.9V5.3L7.6 9.2H4Z"/><path d="M15.7 8.6a5 5 0 0 1 0 6.8M18.3 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <svg class="icon icon-mute" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.2v5.6h3.6l4.9 3.9V5.3L7.6 9.2H4Z"/><path d="M15.6 9.2l5 5.6M20.6 9.2l-5 5.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <input class="volume" id="volume-slider" type="range" min="0" max="100" step="1" value="65" aria-label="Music volume">
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 01 · WELCOME -->
+    <section class="scene scene--welcome is-active" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome__bg" aria-hidden="true">
+        <span class="orb orb--1"></span>
+        <span class="orb orb--2"></span>
+        <span class="orb orb--3"></span>
+        <span class="orb orb--4"></span>
+        <span class="halo"></span>
+        <span class="halo halo--inner"></span>
+        <span class="halo__star halo__star--1">✦</span>
+        <span class="halo__star halo__star--2">✦</span>
+        <span class="halo__star halo__star--3">✦</span>
+        <div class="fx-layer" data-fx="hearts" data-count="16"></div>
+        <div class="fx-layer" data-fx="sparkles" data-count="26"></div>
+        <div class="fx-layer" data-fx="stars" data-count="24"></div>
+      </div>
+
+      <div class="welcome__inner">
+        <article class="welcome__card">
+          <div class="welcome__crest" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 24 24"><path d="M12 21.2c-.35 0-.7-.12-1-.35C9.8 19.9 2.5 14.4 2.5 8.8 2.5 5.9 4.7 3.8 7.4 3.8c1.9 0 3.5 1 4.6 2.6 1.1-1.6 2.7-2.6 4.6-2.6 2.7 0 4.9 2.1 4.9 5 0 5.6-7.3 11.1-8.5 12.05-.3.23-.65.35-1 .35Z"/></svg>
+            <span></span>
+          </div>
+          <p class="welcome__kicker">A little celebration, made just for you</p>
+          <h1 class="welcome__title" id="welcome-title">Hey <span class="script-accent">Safae</span>! <span class="emoji">❤️</span></h1>
+          <div class="ornament" aria-hidden="true">
+            <span></span><i></i><span></span>
+          </div>
+
+          <div class="welcome__message">
+            <p class="welcome__lead">How are you? <span class="block">Is everything okay?</span></p>
+            <p>You know what? I have something special for you...</p>
+            <p>But first, let's take a little journey through time.</p>
+          </div>
+          <p class="welcome__ready">Are you ready?</p>
+
+          <button class="btn btn--primary btn--large" id="start-btn" type="button">Let's Start Our Journey ❤️</button>
+          <p class="welcome__hint"><span class="welcome__hint-dot" aria-hidden="true"></span> Best experienced with sound on <span aria-hidden="true">🎧</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02 · CHILDHOOD -->
+    <section class="scene scene--childhood" id="childhood" aria-labelledby="childhood-title" hidden>
+      <div class="scene__wash scene__wash--childhood" aria-hidden="true">
+        <span class="wash-blob wash-blob--1"></span>
+        <span class="wash-blob wash-blob--2"></span>
+        <span class="wash-blob wash-blob--3"></span>
+        <div class="fx-layer" data-fx="hearts" data-count="10"></div>
+        <div class="fx-layer" data-fx="sparkles" data-count="18"></div>
+      </div>
+      <div class="scene-decor scene-decor--childhood" aria-hidden="true">
+        <span class="washi washi--1"></span>
+        <span class="washi washi--2"></span>
+        <span class="doodle doodle--1">✦</span>
+        <span class="doodle doodle--2">♡</span>
+        <span class="doodle doodle--3">✦</span>
+        <span class="doodle doodle--4">✿</span>
+      </div>
+
+      <div class="section-shell">
+        <header class="section-head section-head--childhood">
+          <p class="eyebrow"><span></span>Chapter One · Little Safae<span></span></p>
+          <h2 id="childhood-title" data-autofocus tabindex="-1">Once Upon a Time... <span class="emoji">✨</span></h2>
+          <p class="section-sub">Let's go back to the days when you were just a little girl.</p>
+        </header>
+
+        <div class="gallery gallery--childhood" id="childhood-gallery" role="group" aria-roledescription="photo album" aria-label="Childhood memories of Safae">
+          <div class="gallery__photos">
+            <div class="gallery__stage">
+              <div class="memory-deck" data-gallery-deck></div>
+            </div>
+
+            <div class="gallery__controls">
+              <button class="nav-btn nav-btn--prev" type="button" data-gallery-prev aria-label="Previous childhood memory">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Previous</span>
+              </button>
+              <div class="gallery__progress" aria-live="polite">
+                <span class="gallery__count"><b data-gallery-current>1</b><span class="sep">/</span><span data-gallery-total>0</span></span>
+                <div class="pips" data-gallery-pips role="group" aria-label="Choose a memory"></div>
+              </div>
+              <button class="nav-btn nav-btn--next" type="button" data-gallery-next aria-label="Next childhood memory">
+                <span>Next</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+
+            <p class="memory-note"><span class="memory-note__mark" aria-hidden="true">✦</span> Look at you! You were such a little sunshine. 🥹❤️</p>
+
+            <div class="gallery__cta">
+              <button class="btn btn--primary btn--large" type="button" data-gallery-cta>Next Memory →</button>
+            </div>
+          </div>
+
+          <div class="gallery__finale" data-gallery-finale hidden>
+            <article class="finale-card finale-card--childhood">
+              <div class="finale-card__photos" aria-hidden="true">
+                <span class="mini-polaroid mini-polaroid--1"><i>♡</i></span>
+                <span class="mini-polaroid mini-polaroid--2"><i>✦</i></span>
+                <span class="mini-polaroid mini-polaroid--3"><i>♡</i></span>
+              </div>
+              <p class="finale-card__count" data-gallery-count></p>
+              <h3 data-finale-heading tabindex="-1">Those little moments became beautiful memories. <span class="emoji">❤️</span></h3>
+              <p class="finale-card__sub">A little girl with a huge heart — and a whole beautiful life ahead of her.</p>
+              <button class="btn btn--primary btn--large" type="button" data-gallery-finale-cta>See How You've Grown ✨</button>
+              <button class="text-btn" type="button" data-gallery-back><span aria-hidden="true">←</span> Back to the photos</button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · GROWING UP TRANSITION -->
+    <section class="scene scene--growing" id="growing" aria-labelledby="growing-title" hidden>
+      <h2 class="sr-only" id="growing-title" data-autofocus tabindex="-1">Growing Up</h2>
+      <div class="growing__sky" aria-hidden="true">
+        <span class="growing__aurora growing__aurora--1"></span>
+        <span class="growing__aurora growing__aurora--2"></span>
+        <span class="time-portal"><i></i><i></i><i></i><b></b></span>
+        <span class="growing__beam"></span>
+        <div class="fx-layer" data-fx="stars" data-count="46"></div>
+        <div class="fx-layer" data-fx="sparkles" data-count="16"></div>
+      </div>
+
+      <div class="growing__content">
+        <p class="eyebrow eyebrow--gold growing__eyebrow"><span></span>Chapter Two · Growing Up<span></span></p>
+        <div class="growing__lines" aria-live="polite">
+          <p class="growing__line growing__line--1">Time flies, doesn't it?</p>
+          <p class="growing__line growing__line--2">That little girl grew up... <span>and look at her now. <span class="emoji">❤️</span></span></p>
+        </div>
+        <button class="btn btn--outline-gold growing__continue" id="growing-continue" type="button" disabled>Continue <span aria-hidden="true">→</span></button>
+      </div>
+
+      <div class="growing__frames" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- 04 · ADULT MEMORIES -->
+    <section class="scene scene--adult" id="adult" aria-labelledby="adult-title" hidden>
+      <div class="scene__wash scene__wash--adult" aria-hidden="true">
+        <span class="adult__arch adult__arch--outer"></span>
+        <span class="adult__arch adult__arch--inner"></span>
+        <span class="wash-blob wash-blob--1"></span>
+        <span class="wash-blob wash-blob--2"></span>
+        <span class="adult__glow"></span>
+        <div class="fx-layer" data-fx="hearts" data-count="8"></div>
+        <div class="fx-layer" data-fx="sparkles" data-count="20"></div>
+        <div class="fx-layer" data-fx="stars" data-count="10"></div>
+      </div>
+      <span class="adult__watermark" aria-hidden="true">Safae</span>
+      <div class="scene-decor scene-decor--adult" aria-hidden="true">
+        <span class="adult__rule adult__rule--left"></span>
+        <span class="adult__rule adult__rule--right"></span>
+      </div>
+
+      <div class="section-shell section-shell--adult">
+        <header class="section-head section-head--adult">
+          <p class="eyebrow"><span></span>Chapter Three · The Beautiful You Today<span></span></p>
+          <h2 id="adult-title" data-autofocus tabindex="-1">The Beautiful <em>You</em>, Today</h2>
+          <p class="section-sub">Still the same sweet heart — only now it blooms in a whole new light.</p>
+        </header>
+
+        <div class="gallery gallery--adult" id="adult-gallery" role="group" aria-roledescription="photo album" aria-label="Recent memories of Safae">
+          <div class="gallery__photos">
+            <div class="gallery__stage">
+              <div class="memory-deck" data-gallery-deck></div>
+            </div>
+
+            <div class="gallery__controls">
+              <button class="nav-btn nav-btn--prev" type="button" data-gallery-prev aria-label="Previous adult memory">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Previous</span>
+              </button>
+              <div class="gallery__progress" aria-live="polite">
+                <span class="gallery__count"><b data-gallery-current>1</b><span class="sep">/</span><span data-gallery-total>0</span></span>
+                <div class="pips" data-gallery-pips role="group" aria-label="Choose a memory"></div>
+              </div>
+              <button class="nav-btn nav-btn--next" type="button" data-gallery-next aria-label="Next adult memory">
+                <span>Next</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+
+            <div class="gallery__cta">
+              <button class="btn btn--primary btn--large" type="button" data-gallery-cta>Next Memory →</button>
+            </div>
+          </div>
+
+          <div class="gallery__finale" data-gallery-finale hidden>
+            <article class="adult-letter">
+              <div class="adult-letter__frame">
+                <span class="adult-letter__seal" aria-hidden="true">S</span>
+                <p class="adult-letter__eyebrow">And here you are</p>
+                <h3 data-finale-heading tabindex="-1">Look at you now! <span class="emoji">❤️</span></h3>
+                <div class="ornament" aria-hidden="true">
+                  <span></span><i></i><span></span>
+                </div>
+                <p class="adult-letter__lead">You've grown up and started another beautiful year of your life.</p>
+                <p>From that little girl in those old pictures to the amazing person you are today...</p>
+                <p class="adult-letter__emphasis">You deserve all the happiness in the world.</p>
+                <button class="btn btn--primary btn--large" type="button" data-gallery-finale-cta>One Last Thing... 💌</button>
+                <button class="text-btn" type="button" data-gallery-back><span aria-hidden="true">←</span> Back to the photos</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · BIRTHDAY WISH -->
+    <section class="scene scene--wish" id="wish" aria-labelledby="wish-title" hidden>
+      <div class="wish__bg" aria-hidden="true">
+        <span class="wish__aura"></span>
+        <span class="wish__ring wish__ring--1"></span>
+        <span class="wish__ring wish__ring--2"></span>
+        <span class="wish__cloud wish__cloud--1"></span>
+        <span class="wish__cloud wish__cloud--2"></span>
+        <span class="wish__cloud wish__cloud--3"></span>
+        <div class="fx-layer" data-fx="hearts" data-count="12"></div>
+        <div class="fx-layer" data-fx="sparkles" data-count="22"></div>
+        <div class="fx-layer" data-fx="stars" data-count="14"></div>
+      </div>
+      <div class="scene-decor scene-decor--wish" aria-hidden="true">
+        <span class="wish__doodle wish__doodle--1">✦</span>
+        <span class="wish__doodle wish__doodle--2">♡</span>
+        <span class="wish__doodle wish__doodle--3">✦</span>
+        <span class="wish__doodle wish__doodle--4">♡</span>
+      </div>
+
+      <div class="wish__inner">
+        <article class="wish-card">
+          <span class="wish-card__frame" aria-hidden="true"></span>
+          <div class="wish-card__seal" aria-hidden="true"><span>S</span></div>
+          <p class="eyebrow eyebrow--wish"><span></span>Chapter Four · A Birthday Wish<span></span></p>
+          <h2 class="wish-card__title" id="wish-title" data-autofocus tabindex="-1">A Wish, Written <em>Just for You</em></h2>
+          <div class="ornament" aria-hidden="true">
+            <span></span><i></i><span></span>
+          </div>
+          <p class="wish-card__text">I hope this new chapter of your life brings you endless happiness, beautiful memories, unforgettable moments, and everything your heart wishes for.</p>
+          <p class="wish-card__text">Never stop smiling, never stop shining, and always stay the wonderful person you are.</p>
+          <p class="wish-card__big">Happy Birthday, Safae! <span class="emoji">????</span></p>
+          <button class="btn btn--primary btn--large" id="wish-btn" type="button">Open Your Final Surprise ??</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06 ? FINAL BIRTHDAY CELEBRATION -->
+    <section class="scene scene--finale finale-celebration" id="finale" aria-labelledby="finale-title" hidden>
+      <canvas class="finale__canvas" id="celebration-canvas" aria-hidden="true"></canvas>
+      <div class="finale__sky" aria-hidden="true">
+        <span class="finale__nebula finale__nebula--1"></span>
+        <span class="finale__nebula finale__nebula--2"></span>
+        <span class="finale__nebula finale__nebula--3"></span>
+        <div class="fx-layer fx-layer--confetti" data-fx="confetti" data-count="54"></div>
+        <div class="fx-layer" data-fx="hearts" data-count="20"></div>
+        <div class="fx-layer" data-fx="sparkles" data-count="28"></div>
+        <div class="fx-layer" data-fx="stars" data-count="36"></div>
+      </div>
+      <div class="finale__vignette" aria-hidden="true"></div>
+
+      <div class="finale__content">
+        <p class="finale__eyebrow"><span></span>And now, make a wish<span></span></p>
+        <div class="finale__crest" aria-hidden="true">
+          <span class="finale__crest-wing"></span>
+          <span class="finale__crest-star">?</span>
+          <span class="finale__crest-wing"></span>
+        </div>
+        <h2 class="finale__title" id="finale-title" data-autofocus tabindex="-1">
+          <span class="finale__title-top">HAPPY BIRTHDAY</span>
+          <span class="finale__title-name">SAFAE! <span class="finale__title-emoji emoji">????</span></span>
+        </h2>
+        <div class="ornament ornament--gold finale__ornament" aria-hidden="true">
+          <span></span><i></i><span></span>
+        </div>
+        <p class="finale__wish">May this new year of your life be as beautiful and special as you are.</p>
+        <p class="finale__signoff">With all my love, today and always <span class="emoji" aria-hidden="true">??</span></p>
+      </div>
+
+      <p class="finale__footer" aria-hidden="true"><span>?</span> For Safae, always <span>?</span></p>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="bg-music" src="music/birthday.mp3" loop preload="auto"></audio>
+</body>
+</html>
